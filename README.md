@@ -1,16 +1,79 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Surili Reknod</h1>
 
-<!--
-**SuriliReknod18/SuriliReknod18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">B.Tech Information Technology Student | Aspiring Software Engineer</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  Passionate about Java, Data Structures & Algorithms, and Software Development.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👩‍💻 About Me
+
+- 🎓 B.Tech Information Technology Student
+- 💻 Interested in Software Engineering and Development
+- 🌱 Currently learning Java and Data Structures & Algorithms
+- 🚀 Building projects and improving my programming skills
+- 🎯 Aspiring Software Engineer
+- 💡 Love solving problems and learning new technologies
+
+---
+
+## 🛠️ Technical Skills
+
+*Programming Languages*
+- Java
+- C
+
+*Core Computer Science*
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- DBMS
+
+*Web Technologies*
+- HTML
+- CSS
+- JavaScript (Learning)
+
+*Tools*
+- Git
+- GitHub
+- VS Code
+
+---
+
+## 🚀 My Projects
+
+### 1. Online Student Leave Application System
+An academic project designed to simplify the student leave application process.
+
+### 2. Personal Portfolio Website
+A personal website to showcase my skills, projects and achievements.
+
+### 3. Java DSA Practice
+A collection of Java programming exercises and Data Structures & Algorithms problems.
+
+---
+
+## 📜 Certifications
+
+- C Programming – CodeChef
+- Java Programming – CodeChef
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SuriliReknod18&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SuriliReknod18&layout=compact&theme=tokyonight)
+
+---
+
+## 🤝 Connect With Me
+
+- GitHub: https://github.com/SuriliReknod18
+
+---
+
+⭐ Thanks for visiting my profile!
